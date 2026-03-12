@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>비타의 포트폴리오</title>    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>    
+    <script src="js/po.js"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+    <link href="https://fonts.googleapis.com/css2?family=42dot+Sans:wght@300..800&family=Poor+Story&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/po.css">
+</head>
+<body>
+    <header id="top">
+        <nav>
+            <div>
+                <button type="button" class="material-symbols-outlined">menu</button>
+                <p>KIM VI TA</p>
+                <div id="menu">
+                    <a href="#top">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#event">Event</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </nav>
+        <div id="typing">
+            <span id="typeText"></span>
+            <span id="cursor">|</span>
+        </div>
+        <a href="#about" id="click">
+            <b class="material-symbols-outlined">keyboard_arrow_down</b>
+            <i>Click</i>
+        </a>
+    </header>
+    <section id="about">
+        <h2>About</h2>
+        <img src="images/me.png" alt="김비타">
+        <q>
+            <mark>일할 때는 높은 몰입도로 디테일까지 고민하며, 창의적이고 도전적인 편집을 추구하는 사람입니다.</mark>
+        </q>
+        <div>
+            <section>
+                <h3>Profile</h3>
+                <p>
+                    이름: 김비타(KIM VI TA)<br>
+                    나이: 26세(01년생)<br>
+                    성별: 여성<br>
+                    발로란트 티어: 현티-아섭 불1,최티-한섭 불3 <br>
+                    디스코드 닉네임: VI_TA <br>
+                    이메일: amkg806914@naver.com
+                </p>
+            </section>
+            <section id="skill">
+                <h3>Skill</h3>
+                <form>
+                    <p>
+                        <label>premiere Pro</label>
+                        <progress value="0" max="100" id="js">85%</progress>
+                    </p>
+                    <p>
+                        <label>capcut</label>
+                        <progress value="0" max="100" id="figma">35%</progress>
+                    </p>
+                    <p>
+                        <label>Photoshop</label>
+                        <progress value="0" max="100" id="photoshop">80%</progress>
+                    </p>
+                    <p>
+                        <label>Illustrator</label>
+                        <progress value="0" max="100" id="illust">35%</progress>
+                    </p>
+                    <p>
+                        <label>HTML/CSS</label>
+                        <progress value="0" max="100" id="html">70%</progress>
+                    </p>
+                    <p>
+                        <label>Figma</label>
+                        <progress value="0" max="100" id="figma">80%</progress>
+                    </p>
+                    <p>
+                        <label>Adobe Express</label>
+                        <progress value="0" max="100" id="figma">70%</progress>
+                    </p>
+                </form>
+            </section>
+        </div>
+    </section>
+    <div id="portfolio">
+        <h2>Portfolio</h2>
+        <section id="port2">
+            <div class="left">
+                <h3>영상 편집 포트폴리오</h3>
+                <ul>
+                    <li>
+                        <b>영상 편집</b>
+                        <span>영상 편집 작업</span>
+                    </li>
+                    <li>
+                        <b>제작기간</b>
+                        <span>상시 업데이트</span>
+                    </li>
+                    <li>
+                        <b>키워드</b>
+                        <span>유튜브,영상편집,포트폴리오,자막,컷,효과,브금,구성 등</span>
+                    </li>
+                    <li>
+                        <b>콘텐츠 설명</b>
+                            <span>유튜브 콘텐츠에 최적화된 영상 편집 포트폴리오입니다. 빠른 템포의 컷 편집과 가독성 높은 자막, 효과음과 BGM을 활용하고 재미를 위한 구성과 연출을 더해 시청자의 집중도를 높이며 콘텐츠의 재미와 몰입도를 극대화하는 편집을 지향했습니다.</span>
+                    </li>
+                </ul>
+                <nav>
+                   <!--<a href="https://www.figma.com/design/bGFjoINhLH17jU9CMDbtxq/%EC%95%A0%EB%8B%88?node-id=0-1&t=EQkdG5pIMkBZUjuJ-1" target="_blank">피그마 작업과정</a>
+                    <a href="site/story.pdf" target="_blank">스토리보드 바로가기</a>-->
+                    <a href="https://youtube.com/playlist?list=PLZ-9yKuN_WL3XhnXK0umqzl2AkQgSkV3z&si=IYVVnbhqFCTxMlGx" target="_blank" onclick="window.open(this.href, 'win1','top=10,left=300 , width=414, height=740')">숏 폼 바로가기</a>
+                    <a href="https://www.youtube.com/playlist?list=PLZ-9yKuN_WL1QInGe6ve4rbNZPjF6x0Qt" target="_blank" onclick="window.open(this.href, 'win1','top=10,left=300 , width=414, height=740')">롱 폼 바로가기</a>
+                </nav>
+            </div>
+            <div class="right">
+                <img src="images/desk.png" alt="유튜브 영상편집 포트폴리오">
+            </div>
+        </section>        
+        <section id="port1">
+            <div class="left">
+                <h3>ANI-Whale</h3>
+                <ul>
+                    <li>
+                        <b>애니웨일</b>
+                        <span>포토샵&피그마 스마트 문화 앱 작업</span>
+                    </li>
+                    <li>
+                        <b>제작기간</b>
+                        <span>2025.06.09 ~ 2025.06.10</span>
+                    </li>
+                    <li>
+                        <b>페이지명</b>
+                        <span>포토샵&피그마를 이용한 스마트 문화 앱 개발</span>
+                    </li>
+                    <li>
+                        <b>키워드</b>
+                        <span>애니메이션,영화,새로운</span>
+                    </li>
+                    <li>
+                        <b>콘셉트</b>
+                            <span>미디어 세대 영향으로 명작 애니들 수요가 늘어나고 그로인해 애니를 찾는 사람들도 
+                            많아지는 추세입니다.
+                            그러나 정작 애니를 찾는 사람들을 위한 사이트는 국내에서 손꼽을 만큼  없는 편이라 
+                            사람들이 더 쉽게 애니를 접할 수 있고 더 많은 명작들을 통해 추억을 쌓을 수 있도록 
+                            기획하였습니다.</span>
+                    </li>
+                </ul>
+                <nav>
+                    <a href="https://www.figma.com/design/bGFjoINhLH17jU9CMDbtxq/%EC%95%A0%EB%8B%88?node-id=0-1&t=b6q04F3Y1YfRWMI9-1" target="_blank">피그마 작업과정</a>
+                    <a href="site/story.pdf" target="_blank">스토리보드 바로가기</a>
+                    <a href="https://www.figma.com/proto/bGFjoINhLH17jU9CMDbtxq/%EC%95%A0%EB%8B%88?node-id=5-7&starting-point-node-id=5%3A7&t=UG9nw7qI5hzKWLau-1" target="_blank">프로토타입 바로가기</a> 
+                </nav>
+            </div>
+            <div class="right">
+                <img src="images/애니웨일 아이퐁.png" alt="애니웨일 스마트 모바일">
+            </div>
+        </section>
+    </div>
+    <section id="event">
+        <h2>Event & Detail</h2>
+        <div>
+            <button type="button">
+                <img src="images/event-19.jpg" alt="강아지 짜먹는 유산균 상품상세페이지">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>
+            <button type="button">
+                <img src="images/event-11.jpg" alt="플라워 샵 이벤트">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>
+            <button type="button">
+                <img src="images/aclay-1.jpg" alt="어클레이 상품 상세페이지">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>
+            <button type="button">
+                <img src="images/event-8.jpg" alt="반려동물 등록 카드뉴스">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>            
+            <button type="button">
+                <img src="images/event-15.jpg" alt="삼성페스타 이벤트">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button> 
+            <button type="button">
+                <img src="images/event-17.jpg" alt="토이앤조이 굿즈샵">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>
+            <button type="button">
+                <img src="images/event-9.jpg" alt="빛나는 당신의 밤">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>            
+            <button type="button">
+                <img src="images/event-16.jpg" alt="메루루 상품 상세페이지">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>
+            <button type="button">
+                <img src="images/event-13.jpg" alt="하버드 집중력 수업 이벤트">
+                <i class="material-symbols-outlined">search</i>
+                <b>자세히보기</b>
+            </button>
+        </div>
+    </section>
+    <section id="contact">
+        <h2>
+            Contact Us
+            <b>소중한 연락을 기다립니다.</b>
+        </h2>
+        <div>
+            <section>
+                <a href="mailto:amkg806914@naver.com"><i class="fa-solid fa-envelope"></i></a>
+                <h3>E-mail</h3>
+                <p>amkg806914@naver.com</p>
+            </section>
+            <section>
+                <a href="https://discord.com/users/VI_TA7" target="_blank"><i class="fa-brands fa-discord"></i></a>
+                <h3>Discord</h3>
+                <a href="https://discord.com/users/VI_TA7">VI_TA7</a>
+            </section>
+            <section>
+                <a href="https://open.kakao.com/o/sX05X2ki" target="_blank"><img src="images/koko.png" alt="카카오톡"></a>
+                <h3>kaka'O</h3>
+                <p>카카오톡</p>
+            </section>
+        </div>
+    </section>
+    <!-- 큰이미지보이기 (팝업모달) -->
+     <section id="popup" title="클릭하면 창이 닫힙니다.">
+        <h3>작품제목</h3>
+        <img src="#" alt="#">        
+     </section>
+</body>
+</html>
